@@ -148,6 +148,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0424-longest-repeating-character-replacement](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0424-longest-repeating-character-replacement/) | Medium |
 | [1328-break-a-palindrome](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/1328-break-a-palindrome/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 ## Two Pointers
@@ -158,4 +159,12 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2256-minimum-average-difference](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/2256-minimum-average-difference/) | Medium |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0424-longest-repeating-character-replacement](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0424-longest-repeating-character-replacement/) | Medium |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0424-longest-repeating-character-replacement](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0424-longest-repeating-character-replacement/) | Medium |
 <!---LeetCode Topics End-->
