@@ -88,6 +88,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0658-find-k-closest-elements](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0658-find-k-closest-elements/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0875-koko-eating-bananas/) | Medium |
 | [0948-bag-of-tokens](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0948-bag-of-tokens/) | Medium |
+| [2226-maximum-candies-allocated-to-k-children](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/2226-maximum-candies-allocated-to-k-children/) | Medium |
 | [2256-minimum-average-difference](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/2256-minimum-average-difference/) | Medium |
 | [3038-maximum-number-of-operations-with-the-same-score-i](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/3038-maximum-number-of-operations-with-the-same-score-i/) | Easy |
 | [3040-maximum-number-of-operations-with-the-same-score-ii](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/3040-maximum-number-of-operations-with-the-same-score-ii/) | Medium |
@@ -117,6 +118,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0540-single-element-in-a-sorted-array](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0540-single-element-in-a-sorted-array/) | Medium |
 | [0658-find-k-closest-elements](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0658-find-k-closest-elements/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0875-koko-eating-bananas/) | Medium |
+| [2226-maximum-candies-allocated-to-k-children](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/2226-maximum-candies-allocated-to-k-children/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
