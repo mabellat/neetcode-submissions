@@ -11,7 +11,7 @@ public:
     int maximumCandies(vector<int>& candies, long long k) {
         int n = candies.size();
         if(accumulate(begin(candies), end(candies), 0LL) < k) return false;
-        if(accumulate(begin(candies), end(candies), 0LL) == k) return true;
+        // if(accumulate(begin(candies), end(candies), 0LL) == k) return true;
         long long l = 1, h = accumulate(begin(candies), end(candies), 0LL), ans = 0;
         while(l<=h){
             long long mid = l+(h-l)/2;
