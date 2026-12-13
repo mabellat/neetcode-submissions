@@ -160,6 +160,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0076-minimum-window-substring](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Hard/0076-minimum-window-substring/) | Hard |
 | [0424-longest-repeating-character-replacement](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0424-longest-repeating-character-replacement/) | Medium |
 | [1328-break-a-palindrome](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/1328-break-a-palindrome/) | Medium |
+| [1844-replace-all-digits-with-characters](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/1844-replace-all-digits-with-characters/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
