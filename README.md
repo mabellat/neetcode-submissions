@@ -88,6 +88,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0658-find-k-closest-elements](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0658-find-k-closest-elements/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0875-koko-eating-bananas/) | Medium |
 | [0948-bag-of-tokens](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0948-bag-of-tokens/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/1992-find-all-groups-of-farmland/) | Medium |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/2226-maximum-candies-allocated-to-k-children/) | Medium |
 | [2256-minimum-average-difference](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/2256-minimum-average-difference/) | Medium |
 | [3038-maximum-number-of-operations-with-the-same-score-i](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/3038-maximum-number-of-operations-with-the-same-score-i/) | Easy |
@@ -125,6 +126,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0074-search-a-2d-matrix](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0074-search-a-2d-matrix/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/1992-find-all-groups-of-farmland/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -205,4 +207,12 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0190-reverse-bits](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/0190-reverse-bits/) | Easy |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/1992-find-all-groups-of-farmland/) | Medium |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/1992-find-all-groups-of-farmland/) | Medium |
 <!---LeetCode Topics End-->
