@@ -97,6 +97,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Hard/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
+| [3830-longest-alternating-subarray-after-removing-at-most-one-element](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Hard/3830-longest-alternating-subarray-after-removing-at-most-one-element/) | Hard |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -107,6 +108,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [3040-maximum-number-of-operations-with-the-same-score-ii](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/3040-maximum-number-of-operations-with-the-same-score-ii/) | Medium |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Hard/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
+| [3830-longest-alternating-subarray-after-removing-at-most-one-element](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Hard/3830-longest-alternating-subarray-after-removing-at-most-one-element/) | Hard |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -223,5 +225,6 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [3830-longest-alternating-subarray-after-removing-at-most-one-element](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Hard/3830-longest-alternating-subarray-after-removing-at-most-one-element/) | Hard |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 <!---LeetCode Topics End-->
