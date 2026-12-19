@@ -89,6 +89,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0875-koko-eating-bananas](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0875-koko-eating-bananas/) | Medium |
 | [0948-bag-of-tokens](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0948-bag-of-tokens/) | Medium |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/1186-maximum-subarray-sum-with-one-deletion/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/1992-find-all-groups-of-farmland/) | Medium |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/2226-maximum-candies-allocated-to-k-children/) | Medium |
 | [2256-minimum-average-difference](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/2256-minimum-average-difference/) | Medium |
@@ -173,12 +174,14 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0424-longest-repeating-character-replacement](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0424-longest-repeating-character-replacement/) | Medium |
 | [1328-break-a-palindrome](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/1328-break-a-palindrome/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/1844-replace-all-digits-with-characters/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0658-find-k-closest-elements](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0658-find-k-closest-elements/) | Medium |
 | [0948-bag-of-tokens](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0948-bag-of-tokens/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
