@@ -174,6 +174,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0076-minimum-window-substring](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Hard/0076-minimum-window-substring/) | Hard |
 | [0424-longest-repeating-character-replacement](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0424-longest-repeating-character-replacement/) | Medium |
 | [1328-break-a-palindrome](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/1328-break-a-palindrome/) | Medium |
+| [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/2124-check-if-all-as-appears-before-all-bs/) | Easy |
@@ -183,6 +184,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | ------- | ------- |
 | [0658-find-k-closest-elements](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0658-find-k-closest-elements/) | Medium |
 | [0948-bag-of-tokens](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0948-bag-of-tokens/) | Medium |
+| [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -232,4 +234,8 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | ------- | ------- |
 | [3830-longest-alternating-subarray-after-removing-at-most-one-element](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Hard/3830-longest-alternating-subarray-after-removing-at-most-one-element/) | Hard |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
 <!---LeetCode Topics End-->
