@@ -91,6 +91,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/1186-maximum-subarray-sum-with-one-deletion/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/1992-find-all-groups-of-farmland/) | Medium |
+| [2185-counting-words-with-a-given-prefix](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/2226-maximum-candies-allocated-to-k-children/) | Medium |
 | [2255-count-prefixes-of-a-given-string](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/2255-count-prefixes-of-a-given-string/) | Easy |
 | [2256-minimum-average-difference](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/2256-minimum-average-difference/) | Medium |
@@ -178,6 +179,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [1844-replace-all-digits-with-characters](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/2124-check-if-all-as-appears-before-all-bs/) | Easy |
+| [2185-counting-words-with-a-given-prefix](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2255-count-prefixes-of-a-given-string](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/2255-count-prefixes-of-a-given-string/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -238,4 +240,5 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
+| [2185-counting-words-with-a-given-prefix](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/2185-counting-words-with-a-given-prefix/) | Easy |
 <!---LeetCode Topics End-->
