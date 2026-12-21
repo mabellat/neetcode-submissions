@@ -84,6 +84,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0215-kth-largest-element-in-an-array/) | Medium |
+| [0496-next-greater-element-i](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/0496-next-greater-element-i/) | Easy |
 | [0540-single-element-in-a-sorted-array](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0540-single-element-in-a-sorted-array/) | Medium |
 | [0658-find-k-closest-elements](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0658-find-k-closest-elements/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0875-koko-eating-bananas/) | Medium |
@@ -198,6 +199,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | ------- | ------- |
 | [0076-minimum-window-substring](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Hard/0076-minimum-window-substring/) | Hard |
 | [0424-longest-repeating-character-replacement](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0424-longest-repeating-character-replacement/) | Medium |
+| [0496-next-greater-element-i](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/0496-next-greater-element-i/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -245,9 +247,11 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0496-next-greater-element-i](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/0496-next-greater-element-i/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/2104-sum-of-subarray-ranges/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0496-next-greater-element-i](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/0496-next-greater-element-i/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/2104-sum-of-subarray-ranges/) | Medium |
 <!---LeetCode Topics End-->
