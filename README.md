@@ -110,6 +110,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0045-jump-game-ii](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0055-jump-game/) | Medium |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/1186-maximum-subarray-sum-with-one-deletion/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Hard/2262-total-appeal-of-a-string/) | Hard |
 | [3040-maximum-number-of-operations-with-the-same-score-ii](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/3040-maximum-number-of-operations-with-the-same-score-ii/) | Medium |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Hard/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
@@ -185,6 +186,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2255-count-prefixes-of-a-given-string](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/2255-count-prefixes-of-a-given-string/) | Easy |
+| [2262-total-appeal-of-a-string](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Hard/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -203,6 +205,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0076-minimum-window-substring](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Hard/0076-minimum-window-substring/) | Hard |
 | [0424-longest-repeating-character-replacement](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0424-longest-repeating-character-replacement/) | Medium |
 | [0496-next-greater-element-i](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/0496-next-greater-element-i/) | Easy |
+| [2262-total-appeal-of-a-string](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Hard/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
