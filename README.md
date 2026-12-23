@@ -183,6 +183,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2062-count-vowel-substrings-of-a-string](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/2062-count-vowel-substrings-of-a-string/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2255-count-prefixes-of-a-given-string](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/2255-count-prefixes-of-a-given-string/) | Easy |
@@ -205,6 +206,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0076-minimum-window-substring](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Hard/0076-minimum-window-substring/) | Hard |
 | [0424-longest-repeating-character-replacement](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0424-longest-repeating-character-replacement/) | Medium |
 | [0496-next-greater-element-i](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/0496-next-greater-element-i/) | Easy |
+| [2062-count-vowel-substrings-of-a-string](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/2062-count-vowel-substrings-of-a-string/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Hard/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Sliding Window
