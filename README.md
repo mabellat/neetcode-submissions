@@ -110,6 +110,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0045-jump-game-ii](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0055-jump-game/) | Medium |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/1186-maximum-subarray-sum-with-one-deletion/) | Medium |
+| [2063-vowels-of-all-substrings](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/2063-vowels-of-all-substrings/) | Medium |
 | [2262-total-appeal-of-a-string](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Hard/2262-total-appeal-of-a-string/) | Hard |
 | [3040-maximum-number-of-operations-with-the-same-score-ii](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/3040-maximum-number-of-operations-with-the-same-score-ii/) | Medium |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Hard/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
@@ -184,6 +185,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [1844-replace-all-digits-with-characters](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/2062-count-vowel-substrings-of-a-string/) | Easy |
+| [2063-vowels-of-all-substrings](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/2063-vowels-of-all-substrings/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2255-count-prefixes-of-a-given-string](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/2255-count-prefixes-of-a-given-string/) | Easy |
@@ -218,6 +220,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2063-vowels-of-all-substrings](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/2063-vowels-of-all-substrings/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
@@ -267,4 +270,8 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+## Combinatorics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2063-vowels-of-all-substrings](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/2063-vowels-of-all-substrings/) | Medium |
 <!---LeetCode Topics End-->
