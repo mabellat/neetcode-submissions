@@ -220,6 +220,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0319-bulb-switcher](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0319-bulb-switcher/) | Medium |
 | [2063-vowels-of-all-substrings](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/2063-vowels-of-all-substrings/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Linked List
@@ -274,4 +275,8 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2063-vowels-of-all-substrings](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/2063-vowels-of-all-substrings/) | Medium |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
