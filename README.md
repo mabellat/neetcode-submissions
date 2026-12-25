@@ -221,6 +221,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0319-bulb-switcher/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0672-bulb-switcher-ii/) | Medium |
 | [2063-vowels-of-all-substrings](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/2063-vowels-of-all-substrings/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Linked List
@@ -239,13 +240,16 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0190-reverse-bits](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/0190-reverse-bits/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0672-bulb-switcher-ii/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0672-bulb-switcher-ii/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/1992-find-all-groups-of-farmland/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0672-bulb-switcher-ii/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/1992-find-all-groups-of-farmland/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
