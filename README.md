@@ -104,6 +104,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3830-longest-alternating-subarray-after-removing-at-most-one-element](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Hard/3830-longest-alternating-subarray-after-removing-at-most-one-element/) | Hard |
+| [3842-toggle-light-bulbs](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/3842-toggle-light-bulbs/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -158,6 +159,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Hard/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/3842-toggle-light-bulbs/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -172,6 +174,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3038-maximum-number-of-operations-with-the-same-score-i](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/3038-maximum-number-of-operations-with-the-same-score-i/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/3842-toggle-light-bulbs/) | Easy |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -213,6 +216,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [2062-count-vowel-substrings-of-a-string](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/2062-count-vowel-substrings-of-a-string/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Hard/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/3842-toggle-light-bulbs/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
