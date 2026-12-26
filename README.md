@@ -90,6 +90,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0875-koko-eating-bananas](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0875-koko-eating-bananas/) | Medium |
 | [0948-bag-of-tokens](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0948-bag-of-tokens/) | Medium |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/1186-maximum-subarray-sum-with-one-deletion/) | Medium |
+| [1598-crawler-log-folder](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/1598-crawler-log-folder/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/1992-find-all-groups-of-farmland/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/2104-sum-of-subarray-ranges/) | Medium |
@@ -182,6 +183,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0424-longest-repeating-character-replacement](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/0424-longest-repeating-character-replacement/) | Medium |
 | [1328-break-a-palindrome](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/1328-break-a-palindrome/) | Medium |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
+| [1598-crawler-log-folder](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/1598-crawler-log-folder/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/2062-count-vowel-substrings-of-a-string/) | Easy |
@@ -265,6 +267,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0496-next-greater-element-i](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/0496-next-greater-element-i/) | Easy |
+| [1598-crawler-log-folder](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Easy/1598-crawler-log-folder/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/mabellat/neetcode-submissions/tree/main/LeetCode/Medium/2104-sum-of-subarray-ranges/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
